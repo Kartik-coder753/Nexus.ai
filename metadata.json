@@ -1,0 +1,6 @@
+{
+  "name": "AI Automation Platform",
+  "description": "A premium, fully interactive SaaS landing page and performance dashboard for a next-generation AI automation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
